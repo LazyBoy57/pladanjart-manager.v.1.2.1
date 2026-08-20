@@ -1,0 +1,21 @@
+PLADANJART MANAGER - GITHUB PAGES UPLOAD
+
+IMPORTANT: Upload the CONTENTS of this folder to the ROOT of the GitHub repository.
+Do NOT upload this folder as another nested folder.
+
+At the top level of the repository you must see:
+index.html
+manifest.json
+service-worker.js
+.nojekyll
+css/
+js/
+assets/
+
+GitHub Pages settings:
+Source: Deploy from a branch
+Branch: main
+Folder: /(root)
+
+For repository pladanjart-manager.v1.2 the expected URL is:
+https://lazyboy57.github.io/pladanjart-manager.v1.2/
